@@ -15,16 +15,16 @@
 	url = https://github.com/geoschem/FVdycoreCubed_GridComp.git
 [submodule "geos-chem"]
 	path = src/GCHP_GridComp/GEOSChem_GridComp/geos-chem
-	url = https://github.com/geoschem/geos-chem.git
+	url = https://github.com/maxcharvey/geos-chem.git
 [submodule "HEMCO"]
 	path = src/GCHP_GridComp/GEOSChem_GridComp/HEMCO/HEMCO
-	url = https://github.com/geoschem/HEMCO.git
+	url = https://github.com/maxcharvey/HEMCO.git
 [submodule "geos-chem-shared-docs"]
 	path = docs/source/geos-chem-shared-docs
 	url = https://github.com/geoschem/geos-chem-shared-docs.git
 [submodule "Cloud-J"]
 	path = src/GCHP_GridComp/GEOSChem_GridComp/Cloud-J
-	url = https://github.com/geoschem/Cloud-J
+	url = https://github.com/maxcharvey/Cloud-J.git
 [submodule "HETP"]
 	path = src/GCHP_GridComp/GEOSChem_GridComp/HETP
 	url = https://github.com/geoschem/HETerogeneous-vectorized-or-Parallel.git
